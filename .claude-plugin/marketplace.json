@@ -52,6 +52,15 @@
       ],
       "source": "./matlab",
       "strict": false
+    },
+    {
+      "description": "按 DOI 或 RIS 批量下载科研文献，按研究主题归档，核验 PDF 并列出成功、未成功、已有和重复条目。",
+      "name": "literature-downloader",
+      "skills": [
+        "./"
+      ],
+      "source": "./literature-downloader",
+      "strict": false
     }
   ]
 }
