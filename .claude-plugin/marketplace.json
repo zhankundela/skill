@@ -61,6 +61,15 @@
       ],
       "source": "./literature-downloader",
       "strict": false
+    },
+    {
+      "description": "低 Token 科研文献阅读：增量索引、局部精读、证据卡片、综述矩阵与引用核查。",
+      "name": "literature-reader",
+      "skills": [
+        "./"
+      ],
+      "source": "./literature-reader",
+      "strict": false
     }
   ]
 }
