@@ -1,0 +1,4 @@
+interface:
+  display_name: "低 Token 文献阅读"
+  short_description: "批量建立文献索引、缓存和证据卡片，按需精读并核查引用来源"
+  default_prompt: "使用 $literature-reader 按需阅读文献，复用缓存并保留证据位置。"
