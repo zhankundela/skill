@@ -20,7 +20,7 @@ Then install any skill you want:
 
 Browse all available skills with `/plugin` after adding the marketplace, or see the full list in [`.claude-plugin/marketplace.json`](./.claude-plugin/marketplace.json).
 
-## Skills (6)
+## Skills (7)
 
 | # | Skill | Description |
 |---|-------|-------------|
@@ -30,3 +30,4 @@ Browse all available skills with `/plugin` after adding the marketplace, or see 
 | 4 | **github-issues** | Create, update, and manage GitHub issues using MCP tools. Use this skill when users want to create bug reports, feature requests, or task issues, update existing issues, add labels/assignees/milestones, manage repository labels, set issue fields (dates, priority, custom fields), set issue types, manage issue workflows, link issues, add dependencies, or track blocked-by/blocking relationships. Triggers on requests like "create an issue", "file a bug", "request a feature", "update issue X", "set the priority", "set the start date", "create a label", "rename a label", "list repo labels", "link issues", "add dependency", "blocked by", "blocking", or any GitHub issue management task. |
 | 5 | **matlab** | Builds, reviews, migrates, and plans MATLAB or GNU Octave numerical workflows. Use for arrays, tabular/time data, tests, projects, graphics, MAT files, and explicit Python interoperability. |
 | 6 | **literature-downloader** | 按 DOI 或 RIS 批量下载科研文献，按研究主题归档，核验 PDF 并列出成功、未成功、已有和重复条目。 |
+| 7 | **literature-reader** | 低 Token 科研文献阅读：增量索引、局部精读、证据卡片、综述矩阵与引用核查。 |
